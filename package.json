@@ -1,0 +1,12 @@
+{
+  "name": "elemental-clash",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Elemental Clash - Strategic Card Game",
+  "main": "main.ts",
+  "scripts": {
+    "build": "node main.ts",
+    "serve": "node serve.ts"
+  },
+  "dependencies": {}
+}
